@@ -13,7 +13,7 @@
   <img
     width="55%"
     height="295px"
-    src="https://github-stats-extended.vercel.app/api?username=vagnermengali&card_width=295&show_icons=true&hide_rank=true&include_all_commits=true&custom_title=Estat%C3%ADsticas+de+Vagner&disable_animations=true&number_format=long&show=prs_merged_percentage&count_private=true&title_color=F9FAFB&text_color=9ca3af&bg_color=030712&border_color=1f2937&icon_color=6D28D9&border_radius=16&locale=pt-br"
+    src="https://github-stats-extended.vercel.app/api?username=vagnermengali&card_width=410&show_icons=true&hide_rank=true&include_all_commits=true&custom_title=Estat%C3%ADsticas+de+Vagner&disable_animations=true&number_format=long&show=prs_merged_percentage&count_private=true&title_color=F9FAFB&text_color=9ca3af&bg_color=030712&border_color=1f2937&icon_color=6D28D9&border_radius=16&locale=pt-br"
     alt="Vagner Mengali Estatísticas"
   />
   <img
