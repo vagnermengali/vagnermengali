@@ -4,7 +4,7 @@
 
 <div align="center">
 
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=vagnermengali&show=prs_merged_percentage&show_icons=true&count_private=true&rank_icon=github&hide_border=false&title_color=F9FAFB&icon_color=6D28D9&text_color=9CA3AF&bg_color=030712&border_color=1F2937&border_radius=16" alt="Vagner Mengali github stats"/>
+  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=vagnermengali&show=prs_merged_percentage&show_icons=true&count_private=true&rank_icon=github&hide_border=false&title_color=F9FAFB&icon_color=6D28D9&ring_color=6D28D9&text_color=9CA3AF&bg_color=030712&border_color=1F2937&border_radius=16" alt="Vagner Mengali github stats"/>
 
   <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vagnermengali&layout=compact&hide_border=false&title_color=F9FAFB&text_color=9CA3AF&bg_color=030712&border_color=1F2937&border_radius=16" alt="Vagner Mengali top languages"/>
 
